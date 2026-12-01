@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30 08:26 UTC",
+ "generated": "2026-12-01 02:07 UTC",
  "combined": {
-  "v4": 30873,
+  "v4": 31170,
   "v6": 84
  },
  "sources": {
   "spamhaus_drop": {
-   "fetched": "2026-11-30 08:26 UTC",
+   "fetched": "2026-12-01 02:07 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -17,10 +17,10 @@
     [
      "https://www.spamhaus.org/drop/drop.txt",
      [
-      "; Spamhaus DROP List 2026/11/28 - (c) 2026 The Spamhaus Project SLU",
+      "; Spamhaus DROP List 2026/11/30 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/drop.txt",
-      "; Last-Modified: Sat, 28 Nov 2026 12:09:09 GMT",
-      "; Expires: Sat, 28 Nov 2026 13:26:44 GMT"
+      "; Last-Modified: Mon, 30 Nov 2026 18:07:13 GMT",
+      "; Expires: Mon, 30 Nov 2026 19:26:44 GMT"
      ]
     ],
     [
@@ -35,11 +35,11 @@
    ]
   },
   "firehol_level1": {
-   "fetched": "2026-11-30 08:26 UTC",
+   "fetched": "2026-12-01 02:07 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 4588,
+    "v4": 4587,
     "v6": 0
    },
    "headers": [
@@ -60,15 +60,15 @@
       "# Maintainer      : FireHOL",
       "# Maintainer URL  : http://iplists.firehol.org/",
       "# List source URL :",
-      "# Source File Date: Sun Nov 29 02:59:46 UTC 2026",
+      "# Source File Date: Mon Nov 30 05:59:51 UTC 2026",
       "#",
       "# Category        : attacks",
-      "# Version         : 33223",
+      "# Version         : 33228",
       "#",
-      "# This File Date  : Sun Nov 29 03:57:09 UTC 2026",
+      "# This File Date  : Mon Nov 30 07:02:18 UTC 2026",
       "# Update Frequency: 1 min",
       "# Aggregation     : none",
-      "# Entries         : 3903 subnets, 611178049 unique IPs",
+      "# Entries         : 3902 subnets, 611177793 unique IPs",
       "#",
       "# Full list analysis, including geolocation map, history,",
       "# retention policy, overlaps with other lists, etc.",
@@ -84,11 +84,11 @@
    ]
   },
   "dshield": {
-   "fetched": "2026-11-30 08:26 UTC",
+   "fetched": "2026-12-01 02:07 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 19,
+    "v4": 20,
     "v6": 0
    },
    "headers": [
@@ -104,7 +104,7 @@
       "#     PGP Sign.: https://feeds.dshield.org/block.txt.asc",
       "#",
       "#   comments: systems@isc.sans.edu",
-      "#    updated: 2026-11-30T07:45:52.169613",
+      "#    updated: 2026-12-01T01:45:44.385897",
       "#",
       "#    This list summarizes the top 20 attacking class C (/24) subnets",
       "#   over the last three days. The number of 'attacks' indicates the",
@@ -128,7 +128,7 @@
    ]
   },
   "feodo_tracker": {
-   "fetched": "2026-11-30 08:26 UTC",
+   "fetched": "2026-12-01 02:07 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -153,11 +153,11 @@
    ]
   },
   "emerging_threats": {
-   "fetched": "2026-11-30 08:26 UTC",
+   "fetched": "2026-12-01 02:07 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 1627,
+    "v4": 1616,
     "v6": 0
    },
    "headers": [
@@ -200,7 +200,7 @@
       "#  USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
       "#",
       "#",
-      "# Rev 8031",
+      "# Rev 8034",
       "# Abuse.ch C&C List",
       "# Feodo"
      ]
@@ -208,7 +208,7 @@
    ]
   },
   "ipsum_level2": {
-   "fetched": "2026-11-30 08:26 UTC",
+   "fetched": "2026-12-01 02:07 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -223,11 +223,11 @@
    ]
   },
   "tor_exit": {
-   "fetched": "2026-11-30 08:26 UTC",
+   "fetched": "2026-12-01 02:07 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 692,
+    "v4": 701,
     "v6": 0
    },
    "headers": [
