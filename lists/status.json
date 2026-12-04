@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-03 07:25 UTC",
+ "generated": "2026-12-04 07:57 UTC",
  "combined": {
-  "v4": 32129,
+  "v4": 31245,
   "v6": 84
  },
  "sources": {
   "spamhaus_drop": {
-   "fetched": "2026-12-03 07:25 UTC",
+   "fetched": "2026-12-04 07:57 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 1625,
+    "v4": 1626,
     "v6": 84
    },
    "headers": [
@@ -19,27 +19,27 @@
      [
       "; Spamhaus DROP List 2026/12/03 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/drop.txt",
-      "; Last-Modified: Wed, 02 Dec 2026 13:09:10 GMT",
-      "; Expires: Thu, 03 Dec 2026 07:56:44 GMT"
+      "; Last-Modified: Thu, 03 Dec 2026 12:54:43 GMT",
+      "; Expires: Thu, 03 Dec 2026 13:56:44 GMT"
      ]
     ],
     [
      "https://www.spamhaus.org/drop/dropv6.txt",
      [
-      "; Spamhaus IPv6 DROP List 2026/12/03 - (c) 2026 The Spamhaus Project SLU",
+      "; Spamhaus IPv6 DROP List 2026/12/02 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/dropv6.txt",
       "; Last-Modified: Fri, 20 Nov 2026 09:32:55 GMT",
-      "; Expires: Thu, 03 Dec 2026 07:56:44 GMT"
+      "; Expires: Wed, 02 Dec 2026 10:26:44 GMT"
      ]
     ]
    ]
   },
   "firehol_level1": {
-   "fetched": "2026-12-03 07:25 UTC",
+   "fetched": "2026-12-04 07:57 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 4619,
+    "v4": 4628,
     "v6": 0
    },
    "headers": [
@@ -60,15 +60,15 @@
       "# Maintainer      : FireHOL",
       "# Maintainer URL  : http://iplists.firehol.org/",
       "# List source URL :",
-      "# Source File Date: Wed Dec  2 05:59:48 UTC 2026",
+      "# Source File Date: Thu Dec  3 05:14:47 UTC 2026",
       "#",
       "# Category        : attacks",
-      "# Version         : 33237",
+      "# Version         : 33241",
       "#",
-      "# This File Date  : Wed Dec  2 06:57:36 UTC 2026",
+      "# This File Date  : Thu Dec  3 05:37:26 UTC 2026",
       "# Update Frequency: 1 min",
       "# Aggregation     : none",
-      "# Entries         : 3934 subnets, 611262785 unique IPs",
+      "# Entries         : 3938 subnets, 611267137 unique IPs",
       "#",
       "# Full list analysis, including geolocation map, history,",
       "# retention policy, overlaps with other lists, etc.",
@@ -84,11 +84,11 @@
    ]
   },
   "dshield": {
-   "fetched": "2026-12-03 07:25 UTC",
+   "fetched": "2026-12-04 07:57 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 19,
+    "v4": 20,
     "v6": 0
    },
    "headers": [
@@ -104,7 +104,7 @@
       "#     PGP Sign.: https://feeds.dshield.org/block.txt.asc",
       "#",
       "#   comments: systems@isc.sans.edu",
-      "#    updated: 2026-12-03T06:30:51.090008",
+      "#    updated: 2026-12-04T07:00:47.930280",
       "#",
       "#    This list summarizes the top 20 attacking class C (/24) subnets",
       "#   over the last three days. The number of 'attacks' indicates the",
@@ -128,7 +128,7 @@
    ]
   },
   "feodo_tracker": {
-   "fetched": "2026-12-03 07:25 UTC",
+   "fetched": "2026-12-04 07:57 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -153,11 +153,11 @@
    ]
   },
   "emerging_threats": {
-   "fetched": "2026-12-03 07:25 UTC",
+   "fetched": "2026-12-04 07:57 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 1644,
+    "v4": 1646,
     "v6": 0
    },
    "headers": [
@@ -200,7 +200,7 @@
       "#  USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
       "#",
       "#",
-      "# Rev 8036",
+      "# Rev 8037",
       "# Abuse.ch C&C List",
       "# Feodo"
      ]
@@ -208,11 +208,11 @@
    ]
   },
   "ipsum_level2": {
-   "fetched": "2026-12-03 07:25 UTC",
+   "fetched": "2026-12-04 07:57 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 29116,
+    "v4": 28166,
     "v6": 0
    },
    "headers": [
@@ -223,11 +223,11 @@
    ]
   },
   "tor_exit": {
-   "fetched": "2026-12-03 07:25 UTC",
+   "fetched": "2026-12-04 07:57 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 716,
+    "v4": 724,
     "v6": 0
    },
    "headers": [
