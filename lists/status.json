@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04 20:52 UTC",
+ "generated": "2026-12-05 07:48 UTC",
  "combined": {
-  "v4": 31240,
+  "v4": 31112,
   "v6": 84
  },
  "sources": {
   "spamhaus_drop": {
-   "fetched": "2026-12-04 20:52 UTC",
+   "fetched": "2026-12-05 07:48 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -17,10 +17,10 @@
     [
      "https://www.spamhaus.org/drop/drop.txt",
      [
-      "; Spamhaus DROP List 2026/12/04 - (c) 2026 The Spamhaus Project SLU",
+      "; Spamhaus DROP List 2026/12/05 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/drop.txt",
       "; Last-Modified: Fri, 04 Dec 2026 15:15:25 GMT",
-      "; Expires: Fri, 04 Dec 2026 16:26:44 GMT"
+      "; Expires: Sat, 05 Dec 2026 08:26:44 GMT"
      ]
     ],
     [
@@ -35,7 +35,7 @@
    ]
   },
   "firehol_level1": {
-   "fetched": "2026-12-04 20:52 UTC",
+   "fetched": "2026-12-05 07:48 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -84,11 +84,11 @@
    ]
   },
   "dshield": {
-   "fetched": "2026-12-04 20:52 UTC",
+   "fetched": "2026-12-05 07:48 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 20,
+    "v4": 19,
     "v6": 0
    },
    "headers": [
@@ -104,7 +104,7 @@
       "#     PGP Sign.: https://feeds.dshield.org/block.txt.asc",
       "#",
       "#   comments: systems@isc.sans.edu",
-      "#    updated: 2026-12-04T20:15:51.669548",
+      "#    updated: 2026-12-05T07:30:45.449476",
       "#",
       "#    This list summarizes the top 20 attacking class C (/24) subnets",
       "#   over the last three days. The number of 'attacks' indicates the",
@@ -128,7 +128,7 @@
    ]
   },
   "feodo_tracker": {
-   "fetched": "2026-12-04 20:52 UTC",
+   "fetched": "2026-12-05 07:48 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -153,11 +153,11 @@
    ]
   },
   "emerging_threats": {
-   "fetched": "2026-12-04 20:52 UTC",
+   "fetched": "2026-12-05 07:48 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 1646,
+    "v4": 1649,
     "v6": 0
    },
    "headers": [
@@ -200,7 +200,7 @@
       "#  USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
       "#",
       "#",
-      "# Rev 8037",
+      "# Rev 8038",
       "# Abuse.ch C&C List",
       "# Feodo"
      ]
@@ -208,11 +208,11 @@
    ]
   },
   "ipsum_level2": {
-   "fetched": "2026-12-04 20:52 UTC",
+   "fetched": "2026-12-05 07:48 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 28166,
+    "v4": 28187,
     "v6": 0
    },
    "headers": [
@@ -223,11 +223,11 @@
    ]
   },
   "tor_exit": {
-   "fetched": "2026-12-04 20:52 UTC",
+   "fetched": "2026-12-05 07:48 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 725,
+    "v4": 721,
     "v6": 0
    },
    "headers": [
