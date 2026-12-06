@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05 20:31 UTC",
+ "generated": "2026-12-06 07:36 UTC",
  "combined": {
-  "v4": 31110,
+  "v4": 31216,
   "v6": 84
  },
  "sources": {
   "spamhaus_drop": {
-   "fetched": "2026-12-05 20:31 UTC",
+   "fetched": "2026-12-06 07:36 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -17,25 +17,25 @@
     [
      "https://www.spamhaus.org/drop/drop.txt",
      [
-      "; Spamhaus DROP List 2026/12/05 - (c) 2026 The Spamhaus Project SLU",
+      "; Spamhaus DROP List 2026/12/06 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/drop.txt",
       "; Last-Modified: Sat, 05 Dec 2026 16:49:30 GMT",
-      "; Expires: Sat, 05 Dec 2026 17:56:44 GMT"
+      "; Expires: Sun, 06 Dec 2026 07:56:44 GMT"
      ]
     ],
     [
      "https://www.spamhaus.org/drop/dropv6.txt",
      [
-      "; Spamhaus IPv6 DROP List 2026/12/04 - (c) 2026 The Spamhaus Project SLU",
+      "; Spamhaus IPv6 DROP List 2026/12/06 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/dropv6.txt",
       "; Last-Modified: Fri, 04 Dec 2026 13:23:25 GMT",
-      "; Expires: Fri, 04 Dec 2026 15:26:44 GMT"
+      "; Expires: Sun, 06 Dec 2026 07:56:44 GMT"
      ]
     ]
    ]
   },
   "firehol_level1": {
-   "fetched": "2026-12-05 20:31 UTC",
+   "fetched": "2026-12-06 07:36 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -84,7 +84,7 @@
    ]
   },
   "dshield": {
-   "fetched": "2026-12-05 20:31 UTC",
+   "fetched": "2026-12-06 07:36 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -104,7 +104,7 @@
       "#     PGP Sign.: https://feeds.dshield.org/block.txt.asc",
       "#",
       "#   comments: systems@isc.sans.edu",
-      "#    updated: 2026-12-05T20:15:47.055329",
+      "#    updated: 2026-12-06T06:30:41.504675",
       "#",
       "#    This list summarizes the top 20 attacking class C (/24) subnets",
       "#   over the last three days. The number of 'attacks' indicates the",
@@ -128,7 +128,7 @@
    ]
   },
   "feodo_tracker": {
-   "fetched": "2026-12-05 20:31 UTC",
+   "fetched": "2026-12-06 07:36 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -153,7 +153,7 @@
    ]
   },
   "emerging_threats": {
-   "fetched": "2026-12-05 20:31 UTC",
+   "fetched": "2026-12-06 07:36 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -208,11 +208,11 @@
    ]
   },
   "ipsum_level2": {
-   "fetched": "2026-12-05 20:31 UTC",
+   "fetched": "2026-12-06 07:36 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 28187,
+    "v4": 28204,
     "v6": 0
    },
    "headers": [
@@ -223,11 +223,11 @@
    ]
   },
   "tor_exit": {
-   "fetched": "2026-12-05 20:31 UTC",
+   "fetched": "2026-12-06 07:36 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 719,
+    "v4": 720,
     "v6": 0
    },
    "headers": [
