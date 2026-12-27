@@ -1,41 +1,41 @@
 {
- "generated": "2026-12-27 13:20 UTC",
+ "generated": "2026-12-27 22:17 UTC",
  "combined": {
   "v4": 34893,
   "v6": 85
  },
  "sources": {
   "spamhaus_drop": {
-   "fetched": "2026-12-27 13:20 UTC",
+   "fetched": "2026-12-27 22:17 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 1632,
+    "v4": 1631,
     "v6": 85
    },
    "headers": [
     [
      "https://www.spamhaus.org/drop/drop.txt",
      [
-      "; Spamhaus DROP List 2026/12/22 - (c) 2026 The Spamhaus Project SLU",
+      "; Spamhaus DROP List 2026/12/27 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/drop.txt",
-      "; Last-Modified: Tue, 22 Dec 2026 15:10:44 GMT",
-      "; Expires: Tue, 22 Dec 2026 16:26:44 GMT"
+      "; Last-Modified: Sun, 27 Dec 2026 13:18:09 GMT",
+      "; Expires: Sun, 27 Dec 2026 14:26:44 GMT"
      ]
     ],
     [
      "https://www.spamhaus.org/drop/dropv6.txt",
      [
-      "; Spamhaus IPv6 DROP List 2026/12/22 - (c) 2026 The Spamhaus Project SLU",
+      "; Spamhaus IPv6 DROP List 2026/12/27 - (c) 2026 The Spamhaus Project SLU",
       "; https://www.spamhaus.org/drop/dropv6.txt",
       "; Last-Modified: Tue, 22 Dec 2026 12:52:00 GMT",
-      "; Expires: Tue, 22 Dec 2026 13:56:44 GMT"
+      "; Expires: Sun, 27 Dec 2026 22:56:44 GMT"
      ]
     ]
    ]
   },
   "firehol_level1": {
-   "fetched": "2026-12-27 13:20 UTC",
+   "fetched": "2026-12-27 22:17 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -84,7 +84,7 @@
    ]
   },
   "dshield": {
-   "fetched": "2026-12-27 13:20 UTC",
+   "fetched": "2026-12-27 22:17 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -104,7 +104,7 @@
       "#     PGP Sign.: https://feeds.dshield.org/block.txt.asc",
       "#",
       "#   comments: systems@isc.sans.edu",
-      "#    updated: 2026-12-27T13:00:51.649342",
+      "#    updated: 2026-12-27T19:30:52.788452",
       "#",
       "#    This list summarizes the top 20 attacking class C (/24) subnets",
       "#   over the last three days. The number of 'attacks' indicates the",
@@ -128,7 +128,7 @@
    ]
   },
   "feodo_tracker": {
-   "fetched": "2026-12-27 13:20 UTC",
+   "fetched": "2026-12-27 22:17 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -153,7 +153,7 @@
    ]
   },
   "emerging_threats": {
-   "fetched": "2026-12-27 13:20 UTC",
+   "fetched": "2026-12-27 22:17 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -208,7 +208,7 @@
    ]
   },
   "ipsum_level2": {
-   "fetched": "2026-12-27 13:20 UTC",
+   "fetched": "2026-12-27 22:17 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -223,11 +223,11 @@
    ]
   },
   "tor_exit": {
-   "fetched": "2026-12-27 13:20 UTC",
+   "fetched": "2026-12-27 22:17 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 734,
+    "v4": 735,
     "v6": 0
    },
    "headers": [
