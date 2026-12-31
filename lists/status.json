@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31 06:24 UTC",
+ "generated": "2026-12-31 19:52 UTC",
  "combined": {
-  "v4": 35420,
+  "v4": 35335,
   "v6": 85
  },
  "sources": {
   "spamhaus_drop": {
-   "fetched": "2026-12-31 06:24 UTC",
+   "fetched": "2026-12-31 19:52 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -35,11 +35,11 @@
    ]
   },
   "firehol_level1": {
-   "fetched": "2026-12-31 06:24 UTC",
+   "fetched": "2026-12-31 19:52 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 4608,
+    "v4": 4607,
     "v6": 0
    },
    "headers": [
@@ -60,15 +60,15 @@
       "# Maintainer      : FireHOL",
       "# Maintainer URL  : http://iplists.firehol.org/",
       "# List source URL :",
-      "# Source File Date: Wed Dec 30 04:29:48 UTC 2026",
+      "# Source File Date: Thu Dec 31 02:44:50 UTC 2026",
       "#",
       "# Category        : attacks",
-      "# Version         : 33337",
+      "# Version         : 33340",
       "#",
-      "# This File Date  : Wed Dec 30 04:53:42 UTC 2026",
+      "# This File Date  : Thu Dec 31 03:43:14 UTC 2026",
       "# Update Frequency: 1 min",
       "# Aggregation     : none",
-      "# Entries         : 3925 subnets, 611226689 unique IPs",
+      "# Entries         : 3926 subnets, 611223873 unique IPs",
       "#",
       "# Full list analysis, including geolocation map, history,",
       "# retention policy, overlaps with other lists, etc.",
@@ -84,11 +84,11 @@
    ]
   },
   "dshield": {
-   "fetched": "2026-12-31 06:24 UTC",
+   "fetched": "2026-12-31 19:52 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 19,
+    "v4": 20,
     "v6": 0
    },
    "headers": [
@@ -104,7 +104,7 @@
       "#     PGP Sign.: https://feeds.dshield.org/block.txt.asc",
       "#",
       "#   comments: systems@isc.sans.edu",
-      "#    updated: 2026-12-31T05:45:55.327542",
+      "#    updated: 2026-12-31T18:45:49.816663",
       "#",
       "#    This list summarizes the top 20 attacking class C (/24) subnets",
       "#   over the last three days. The number of 'attacks' indicates the",
@@ -128,7 +128,7 @@
    ]
   },
   "feodo_tracker": {
-   "fetched": "2026-12-31 06:24 UTC",
+   "fetched": "2026-12-31 19:52 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -153,7 +153,7 @@
    ]
   },
   "emerging_threats": {
-   "fetched": "2026-12-31 06:24 UTC",
+   "fetched": "2026-12-31 19:52 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -208,7 +208,7 @@
    ]
   },
   "ipsum_level2": {
-   "fetched": "2026-12-31 06:24 UTC",
+   "fetched": "2026-12-31 19:52 UTC",
    "stale": false,
    "error": null,
    "entries": {
@@ -223,11 +223,11 @@
    ]
   },
   "tor_exit": {
-   "fetched": "2026-12-31 06:24 UTC",
+   "fetched": "2026-12-31 19:52 UTC",
    "stale": false,
    "error": null,
    "entries": {
-    "v4": 740,
+    "v4": 733,
     "v6": 0
    },
    "headers": [
